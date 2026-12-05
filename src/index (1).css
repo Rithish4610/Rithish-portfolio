@@ -3148,74 +3148,13 @@ section[id] {
     animation: none;
   }
 }
-/* GitHub Projects - Text Color Fix */
 
-.gh-projects {
-  --gh-text: #000000;
-  --gh-muted: #333333;
+/* Projects: explicit theme-aware text contrast */
+#projects.gh-projects { --gh-text: #000000; --gh-muted: #333333; }
+html[data-theme="dark"] #projects.gh-projects { --gh-text: #FFFFFF; --gh-muted: #D1D1D1; }
+#projects :is(h2, h3, h4, p, strong, .gh-meta span, .gh-stat span, .gh-updated, .gh-topics span, .gh-sync) {
+  color: var(--gh-text) !important;
+  -webkit-text-fill-color: currentColor;
 }
-
-.gh-projects h2,
-.gh-projects h3,
-.gh-projects p,
-.gh-description,
-.gh-stat span,
-.gh-meta span,
-.gh-updated,
-.gh-topics span,
-.gh-sync {
-  color: var(--gh-text);
-}
-
-/* Dark Mode Text */
-
-[data-theme="dark"] .gh-projects {
-  --gh-text: #FFFFFF;
-  --gh-muted: #D1D1D1;
-}
-
-/* Keep Burgundy Buttons Readable */
-
-.gh-filters button.active,
-.gh-filters button:hover,
-.gh-view-all a,
-.gh-state button {
-  color: #FFFFFF;
-}
-/* FINAL PROJECT TEXT COLOR FIX */
-
-#projects,
-#projects h2,
-#projects h3,
-#projects h4,
-#projects p,
-#projects span,
-#projects strong,
-#projects .gh-description,
-#projects .gh-updated,
-#projects .gh-meta span,
-#projects .gh-topics span {
-  color: #000000 !important;
-}
-
-/* Keep burgundy buttons readable */
-
-#projects .gh-filters button.active,
-#projects .gh-filters button:hover,
-#projects .gh-view-all a,
-#projects .gh-state button {
-  color: #FFFFFF !important;
-}
-
-/* Dark mode */
-
-[data-theme="dark"] #projects,
-[data-theme="dark"] #projects h2,
-[data-theme="dark"] #projects h3,
-[data-theme="dark"] #projects h4,
-[data-theme="dark"] #projects p,
-[data-theme="dark"] #projects span,
-[data-theme="dark"] #projects strong,
-[data-theme="dark"] #projects .gh-updated {
-  color: #FFFFFF !important;
-}
+#projects .gh-heading h2 span { color: var(--gh-accent); }
+#projects :is(.gh-filters button.active, .gh-filters button:hover, .gh-view-all a, .gh-state button) { color: #FFFFFF !important; }
