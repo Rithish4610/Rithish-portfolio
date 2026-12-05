@@ -3148,3 +3148,37 @@ section[id] {
     animation: none;
   }
 }
+/* GitHub Projects - Text Color Fix */
+
+.gh-projects {
+  --gh-text: #000000;
+  --gh-muted: #333333;
+}
+
+.gh-projects h2,
+.gh-projects h3,
+.gh-projects p,
+.gh-description,
+.gh-stat span,
+.gh-meta span,
+.gh-updated,
+.gh-topics span,
+.gh-sync {
+  color: var(--gh-text);
+}
+
+/* Dark Mode Text */
+
+[data-theme="dark"] .gh-projects {
+  --gh-text: #FFFFFF;
+  --gh-muted: #D1D1D1;
+}
+
+/* Keep Burgundy Buttons Readable */
+
+.gh-filters button.active,
+.gh-filters button:hover,
+.gh-view-all a,
+.gh-state button {
+  color: #FFFFFF;
+}
