@@ -3182,3 +3182,40 @@ section[id] {
 .gh-state button {
   color: #FFFFFF;
 }
+/* FINAL PROJECT TEXT COLOR FIX */
+
+#projects,
+#projects h2,
+#projects h3,
+#projects h4,
+#projects p,
+#projects span,
+#projects strong,
+#projects .gh-description,
+#projects .gh-updated,
+#projects .gh-meta span,
+#projects .gh-topics span {
+  color: #000000 !important;
+}
+
+/* Keep burgundy buttons readable */
+
+#projects .gh-filters button.active,
+#projects .gh-filters button:hover,
+#projects .gh-view-all a,
+#projects .gh-state button {
+  color: #FFFFFF !important;
+}
+
+/* Dark mode */
+
+[data-theme="dark"] #projects,
+[data-theme="dark"] #projects h2,
+[data-theme="dark"] #projects h3,
+[data-theme="dark"] #projects h4,
+[data-theme="dark"] #projects p,
+[data-theme="dark"] #projects span,
+[data-theme="dark"] #projects strong,
+[data-theme="dark"] #projects .gh-updated {
+  color: #FFFFFF !important;
+}
